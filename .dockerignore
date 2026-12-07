@@ -1,0 +1,7 @@
+.git
+.gitignore
+.gitattributes
+README.md
+connectors.example.md
+LICENSE
+*.log
